@@ -227,19 +227,3 @@ than being netted into the profit number.
 - **Python 3.8+** — standard library only, for reproducible data generation
 - **pgAdmin / DBeaver** — optional SQL clients
 
-## Author
-
-**Sumit**
-- 📧 sumit.yd06@gmail.com
-- 💻 GitHub: [@kachua-1](https://github.com/kachua-1)
-- 🔗 LinkedIn: _add your profile link_
-
-## Acknowledgements & License
-
-The concept — a SQL study of credit-card usage, repayment and profitability — was inspired by
-[Franklin Durueke's *Credit-Card Usage Behaviour and Profitability Analysis*](https://github.com/franklinanalytics/Credit-Card-Usage-Behaviour-and-Profitability-Analysis).
-QueryQuest is an independent reimplementation with its own reproducible synthetic dataset
-(Indian retail-banking context, INR), a revised profitability model, and original SQL.
-
-Released under the [MIT License](LICENSE). Fork it, extend it, and turn it into a dashboard or a
-credit-scoring model — contributions welcome.
