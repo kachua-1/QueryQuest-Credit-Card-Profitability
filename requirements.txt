@@ -1,0 +1,7 @@
+# QueryQuest : Credit-Card Profitability
+#
+# The data generator (scripts/generate_data.py) uses only the Python standard
+# library, so there are no required third-party packages.
+#
+# Optional, only if you want to explore the CSVs in a notebook:
+# pandas>=2.0
